@@ -1,6 +1,8 @@
 # 2025
 
-| Day | Title           | Part 1     | Part 2           |
-| --- | --------------- | ---------- | ---------------- |
-| 1   | Secret Entrance | Simulation | Math, Simulation |
-| 2   | Gift Shop       | Math       | Math             |
+| Day | Title               | Part 1      | Part 2           |
+| --- | ------------------- | ----------- | ---------------- |
+| 1   | Secret Entrance     | Simulation  | Math, Simulation |
+| 2   | Gift Shop           | Math        | Math             |
+| 3   | Lobby               | Brute Force | Combinations     |
+| 4   | Printing Department | Matrix      | Simulation       |
