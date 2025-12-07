@@ -7,3 +7,4 @@
 | 3   | Lobby               | Brute Force            | Combinations     |
 | 4   | Printing Department | Matrix                 | Simulation       |
 | 5   | Cafeteria           | Sorting, Binary Search | Merge Intervals  |
+| 6   | Trash Compactor     | Strings                | Two Pointers     |
