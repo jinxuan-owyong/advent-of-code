@@ -18,15 +18,10 @@ session=$(cat "$session_path")
 year_path=$(dirname $0)/$year
 day_path=$year_path/$(printf %02d $day)
 
-mkdir -p $day_path/1
-mkdir -p $day_path/2
+mkdir -p $day_path
 set -x
-curl -H "Cookie: session=$session" "https://adventofcode.com/${year}/day/${day}/input" > $day_path/1/puzzle.in
-touch $day_path/1/1.in
-cp $year/template.go $day_path/1/part1.go
-touch $day_path/2/part2.go
-
-ln -s ../1/1.in $day_path/2/1.in
-ln -s ../1/puzzle.in $day_path/2/puzzle.in
+curl -H "Cookie: session=$session" "https://adventofcode.com/${year}/day/${day}/input" > $day_path/puzzle.in
+touch $day_path/1.in
+cp $year/template.go $day_path/main.go
 
 echo "| $day |   |   |   |" >> $year_path/README.md
