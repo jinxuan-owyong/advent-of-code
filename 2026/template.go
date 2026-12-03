@@ -4,9 +4,12 @@ import (
 	"bufio"
 	"log/slog"
 	"os"
+
+	"github.com/jinxuan-owyong/advent-of-code/go/util"
 )
 
 func main() {
+	util.CheckLogLevel()
 	scanner := bufio.NewScanner(os.Stdin)
 	for scanner.Scan() {
 	}
